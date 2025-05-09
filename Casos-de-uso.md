@@ -1,7 +1,6 @@
 ## Diagrama de Casos de Uso
 
-![Diagrama-casos-de-uso](https://github.com/user-attachments/assets/19ae92d6-1093-4f47-9e05-6b60dfbd7035)
-
+![Diagrama-casos-de-uso](https://github.com/user-attachments/assets/59956e54-9078-4f1b-8a68-1fbaa5d9482e)
 
 > 🟠 Funcionalidades editadas
 > 🟢 Funcionalidades nuevas
