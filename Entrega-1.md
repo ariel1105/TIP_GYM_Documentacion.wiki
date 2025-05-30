@@ -1,7 +1,7 @@
 ## Diagrama de Casos de Uso
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/229baecb-c460-43de-b658-9f33cbbd8905" alt="Diagrama-casos-de-uso" height="600px">
+  <img src="https://github.com/user-attachments/assets/0109ae72-3064-4896-b464-acbf4de5fe6c" alt="Diagrama-casos-de-uso" height="400px">
 </div>
 
 > 🟠 Funcionalidades editadas
@@ -10,7 +10,9 @@
 
 ---
 
-### 🟠 Ver actividades disponibles
+## 🟠 Explorar actividades
+
+- ### Ver actividades disponibles
 
 **Actor:** Usuario  
 **Descripción:** El usuario puede ver las actividades ofrecidas por el gimnasio, ya sea en formato de lista o en un calendario semanal.  
@@ -29,7 +31,9 @@
 
 ---
 
-### 🟠 Reservar actividad
+## 🟠 Gestionar turnos
+
+- ### Reservar actividad
 
 **Actor:** Usuario  
 **Descripción:** Confirma la reserva de la actividad para los días seleccionados.  
@@ -42,9 +46,7 @@
   - **Cancelar:** Cierra el alert y permite seguir navegando.  
   - **Loguearme:** Redirige al usuario a la pantalla de Login.  
 
----
-
-### 🟢 Seleccionar turno en calendario semanal
+- ### Seleccionar turno en calendario semanal
 
 **Actor:** Usuario  
 **Descripción:** El usuario selecciona un turno en el calendario semanal
@@ -62,9 +64,7 @@
   - **Loguearme:** Redirige al usuario a la pantalla de Login.  
 - Si la solicitud para obtener turnos semanales falla, se muestra un mensaje de error y la pantalla no se renderiza.  
 
----
-
-### 🟢 Cancelar un turno
+- ### Cancelar un turno
 
 **Actor:** Usuario  
 **Descripción:** El usuario puede cancelar un turno previamente reservado, por ejemplo, si ya no puede asistir desde la página de sus inscripciones.  
@@ -86,7 +86,9 @@
 
 ---
 
-### 🟢 Registrar un usuario
+## 🟢 Autenticacion
+
+- ### Registrar un usuario
 
 **Actor:** Usuario  
 **Descripción:** El usuario puede registrarse creando una nueva cuenta ingresando su nombre, username y password.  
@@ -108,9 +110,7 @@
 **Flujo alternativo:**  
 - Si el usuario ya tiene una cuenta, puede hacer clic en **Iniciar sesión** para ser redirigido a la pantalla de Login.  
 
----
-
-### 🟢 Iniciar sesión
+- ### Iniciar sesión
 
 **Actor:** Usuario  
 **Descripción:** El usuario puede iniciar sesión ingresando su username y password.  
@@ -131,9 +131,7 @@
 - Si el usuario no tiene una cuenta, puede hacer clic en **Registrarse** para ser redirigido a la pantalla de Registro.  
 - Si el usuario no desea iniciar sesión, puede hacer clic en **Continuar sin cuenta**, accediendo a la Home sin autenticación.  
 
----
-
-### 🟢 Cerrar sesión
+- ### Cerrar sesión
 
 **Actor:** Usuario  
 **Descripción:** El usuario puede cerrar sesión desde su perfil, volviendo a la página de inicio sin estar autenticado.  
@@ -145,7 +143,9 @@
 
 ---
 
-### 🟢 Alternar modo claro/oscuro  
+## 🟢 Personalizar interfaz
+
+- ### Alternar modo claro/oscuro
 
 **Actor:** Usuario  
 **Descripción:**  
